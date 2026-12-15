@@ -1,0 +1,24 @@
+llms-full.txt
+  s_aaa61c45c9051d::t_1cbf0cfafad116 6732,6734-6743
+packages/cli/docs/llms-full.txt
+  s_aaa61c45c9051d::t_1cbf0cfafad116 6732,6734-6743
+site/routes/docs/images.tsx
+  s_aaa61c45c9051d::t_8a3a953bff6e4e 343-344,348-354
+  s_aaa61c45c9051d::t_918a64cea582e8 346-347
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d58dcefaaf53404507d76701ba3126e51e191b99",
+  "prompts": {},
+  "sessions": {
+    "s_aaa61c45c9051d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2759c-f1e3-7383-b246-523870c56ce2",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
