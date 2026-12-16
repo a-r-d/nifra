@@ -1,0 +1,23 @@
+site/routes/docs/images.tsx
+  s_4946c2c8048f27::t_61257b36fa419f 348,352-355
+llms-full.txt
+  s_4946c2c8048f27::t_77586158f93fdf 6738,6741-6744
+packages/cli/docs/llms-full.txt
+  s_4946c2c8048f27::t_aca2b383ea6a94 6738,6741-6744
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "0977ba93e83ee45b65b361832bee9ea65ad1613e",
+  "prompts": {},
+  "sessions": {
+    "s_4946c2c8048f27": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2807e-c814-7732-9c89-78c02a49a180",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "aaron decker <aaron@ard.ninja>"
+    }
+  }
+}
